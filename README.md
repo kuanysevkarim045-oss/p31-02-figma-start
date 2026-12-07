@@ -6,16 +6,16 @@
 
 | | ФИО | GitHub | Figma (имя в профиле) |
 |---|---|---|---|
-| Номер команды | | | |
-| Студент 1 | | | |
-| Студент 2 | | | |
+| Номер команды |6 |6| 6|
+| Студент 1 |Куанышев Карим Канатович |kuanysevkarim045-oss |Карим Куанышев |
+| Студент 2 |Абышев Рустем Асхатович |igataullin181 |igataullin181 |
 
 ## Файл Figma команды
 
-Ссылка на файл (доступ «Anyone with the link → can view»):
+Ссылка на файл (доступ «Anyone with the link → can view»): 
 
 ```
-вставьте ссылку сюда
+(https://www.figma.com/design/pam2N6z8zMdRJxhWjmWHDj/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-01?node-id=0-1&m=dev&t=CybHc82EBqLVm47C-1)
 ```
 
 ## Условие
